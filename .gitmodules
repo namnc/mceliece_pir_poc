@@ -1,0 +1,3 @@
+[submodule "via-spec"]
+	path = via-spec
+	url = https://github.com/turanzv/via-spec.git
