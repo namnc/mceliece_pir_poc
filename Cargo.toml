@@ -1,0 +1,31 @@
+[package]
+name = "mceliece-pir-poc"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+classic-mceliece-rust = { version = "3", features = ["mceliece348864"] }
+rand = "0.8"
+sha2 = "0.10"
+hex = "0.4"
+
+[[bin]]
+name = "keygen"
+path = "src/keygen.rs"
+
+[[bin]]
+name = "encaps"
+path = "src/encaps.rs"
+
+[[bin]]
+name = "bench"
+path = "src/bench.rs"
+
+[[bin]]
+name = "pir"
+path = "src/pir.rs"
+
+[[bin]]
+name = "e2e"
+path = "src/e2e.rs"
+
